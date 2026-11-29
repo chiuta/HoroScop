@@ -1,5 +1,17 @@
 # Jurnal de modificări — HoroScop
 
+## 2.2.0 — 2026-11-29
+
+- Nou: antet „Ce este / Ce nu este / Ce spun dovezile” în capul paginii (8 limbi), coerent cu nivelul de dovezi 0 (tradiție / valoare culturală) din catalogul hubului: pozițiile planetelor sunt calcule astronomice verificabile, interpretările astrologice nu au validare științifică.
+- Nou: modul educativ „Efectul Barnum” (secțiune pliabilă): aceeași descriere vagă „personală”, identică pentru toate cele 12 semne; utilizatorul o notează, apoi vede că textul nu depinde de data lui, de ce îl face să pară personal (afirmații largi, ambele sensuri, flatare moderată, nefalsificabil, confirmare selectivă) și cum poate verifica singur. Surse: Forer 1949, Carlson 1985. Nimic nu se salvează, nicio cerere de rețea.
+- Test nou `tests/antet-barnum.test.mjs` (8 limbi, axe, fără rețea/CSP). Formulele de calcul nu s-au schimbat.
+
+Nu implementat / de reținut:
+
+- Textele noi în fr/it/es/pt/de/hu sunt traduceri asistate de AI, neverificate de vorbitori nativi.
+- Cifra „≈4,3 din 5” e media raportată de Forer (1949); nu s-a reprodus experimentul aici.
+- Fără capturi de ecran noi (cele din depozit nu s-au regenerat).
+
 ## 2.1.3 — 2026-11-20
 
 - fff-kit 1.8.1: când `localStorage`/`sessionStorage` aruncă sau lipsesc (cookie-uri și date de site blocate, WebView fără stocare, `<iframe sandbox>`), kitul pune în loc o stocare în memorie, iar pagina pornește în loc să se oprească; datele nu se păstrează după închiderea paginii
