@@ -83,9 +83,9 @@ Lade `index.html` herunter und öffne sie in einem Browser; im geprüften Code b
 
 ## Lizenz
 
-MIT — siehe Datei `LICENSE`. © 2026 Alexandru-Ionuț Chiuță (Alexio). Eventuelle in der Datei enthaltene Drittanbieter-Bibliotheken behalten ihre eigenen Lizenzen.
+Apache-2.0 — siehe Datei `LICENSE`. © 2026 Alexandru-Ionuț Chiuță (Alexio). Eventuelle in der Datei enthaltene Drittanbieter-Bibliotheken behalten ihre eigenen Lizenzen.
 
-Lizenz: MIT (siehe Datei LICENSE). Kontakt: alexio@trom.tf
+Lizenz: Apache-2.0 (siehe Datei LICENSE). Kontakt: alexio@trom.tf
 
 Dieselbe Erklärung steht im HTML-Kopf und in der Fußzeile der App. Der Lizenztext befindet sich in der Datei LICENSE.
 
@@ -136,7 +136,7 @@ Alexio — Alexandru-Ionuț Chiuță, Kontakt: alexio@trom.tf
 
 ## Zusammenfassung
 
-Horoscop · fără frontiere ist eine rumänischsprachige persönliche Ephemeride in einer einzigen Datei: Sie berechnet Planetenpositionen im Browser, vergleicht den heutigen Himmel mit einem Geburtshoroskop und zeigt tägliche Lesungen, Aspekte, solare Revolutionen, Synastrie, ein 3D-Geburts-Orrery, Musik aus Planetentönen und ein herunterladbares WebM-Porträt. Die Profile liegen in localStorage mit JSON-Export/-Import. Im Code wurden keine Netzwerkanfragen gefunden. Lizenz: MIT (siehe Datei LICENSE) (Kontakt: alexio@trom.tf).
+Horoscop · fără frontiere ist eine rumänischsprachige persönliche Ephemeride in einer einzigen Datei: Sie berechnet Planetenpositionen im Browser, vergleicht den heutigen Himmel mit einem Geburtshoroskop und zeigt tägliche Lesungen, Aspekte, solare Revolutionen, Synastrie, ein 3D-Geburts-Orrery, Musik aus Planetentönen und ein herunterladbares WebM-Porträt. Die Profile liegen in localStorage mit JSON-Export/-Import. Im Code wurden keine Netzwerkanfragen gefunden. Lizenz: Apache-2.0 (siehe Datei LICENSE) (Kontakt: alexio@trom.tf).
 
 ## Audit
 

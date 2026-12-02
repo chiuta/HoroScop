@@ -83,9 +83,9 @@ Téléchargez `index.html` et ouvrez-le dans un navigateur ; dans le code vérif
 
 ## Licence
 
-MIT — voir le fichier `LICENSE`. © 2026 Alexandru-Ionuț Chiuță (Alexio). Les éventuelles bibliothèques tierces incluses dans le fichier conservent leurs propres licences.
+Apache-2.0 — voir le fichier `LICENSE`. © 2026 Alexandru-Ionuț Chiuță (Alexio). Les éventuelles bibliothèques tierces incluses dans le fichier conservent leurs propres licences.
 
-Licence : MIT (voir le fichier LICENSE). Contact : alexio@trom.tf
+Licence : Apache-2.0 (voir le fichier LICENSE). Contact : alexio@trom.tf
 
 La même déclaration figure dans l'en-tête HTML et dans le pied de page de l'application. Le texte de la licence se trouve dans le fichier LICENSE.
 
@@ -136,7 +136,7 @@ Alexio — Alexandru-Ionuț Chiuță, contact : alexio@trom.tf
 
 ## Résumé
 
-Horoscop · fără frontiere est une éphéméride personnelle en roumain, en un seul fichier : elle calcule les positions planétaires dans le navigateur, compare le ciel d'aujourd'hui à un thème natal, et affiche des lectures quotidiennes, des aspects, des révolutions solaires, la synastrie, un orrery natal 3D, une musique de tons planétaires et un portrait WebM téléchargeable. Les profils résident dans localStorage avec export/import JSON. Aucune requête réseau n'a été trouvée dans le code. Licence : MIT (voir le fichier LICENSE) (contact : alexio@trom.tf).
+Horoscop · fără frontiere est une éphéméride personnelle en roumain, en un seul fichier : elle calcule les positions planétaires dans le navigateur, compare le ciel d'aujourd'hui à un thème natal, et affiche des lectures quotidiennes, des aspects, des révolutions solaires, la synastrie, un orrery natal 3D, une musique de tons planétaires et un portrait WebM téléchargeable. Les profils résident dans localStorage avec export/import JSON. Aucune requête réseau n'a été trouvée dans le code. Licence : Apache-2.0 (voir le fichier LICENSE) (contact : alexio@trom.tf).
 
 ## Audit
 

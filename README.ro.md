@@ -87,9 +87,9 @@ README documentează acum erorile **măsurate** ale modelului simplu al aplicaț
 
 ## Licență
 
-MIT — vezi fișierul `LICENSE`. © 2026 Alexandru-Ionuț Chiuță (Alexio). Eventualele biblioteci terțe incluse în fișier își păstrează licențele proprii.
+Apache-2.0 — vezi fișierul `LICENSE`. © 2026 Alexandru-Ionuț Chiuță (Alexio). Eventualele biblioteci terțe incluse în fișier își păstrează licențele proprii.
 
-Licență: MIT (vezi fișierul LICENSE). Contact: alexio@trom.tf
+Licență: Apache-2.0 (vezi fișierul LICENSE). Contact: alexio@trom.tf
 
 Aceeași declarație apare în antetul HTML și în subsolul aplicației. Textul licenței se află în fișierul LICENSE.
 
@@ -144,7 +144,7 @@ Alexio — Alexandru-Ionuț Chiuță, contact: alexio@trom.tf
 
 ## Rezumat
 
-Horoscop · fără frontiere este o efemeridă personală într-un singur fișier, în limba română: calculează pozițiile planetare în browser, compară cerul de azi cu o hartă natală și afișează interpretări zilnice, aspecte, reveniri solare, sinastrie, un orrery natal 3D, muzică pe tonurile planetelor și un portret WebM descărcabil. Profilurile se păstrează în localStorage, cu export/import JSON. Nu s-au găsit cereri de rețea în cod. Licență: MIT (vezi fișierul LICENSE) (contact: alexio@trom.tf).
+Horoscop · fără frontiere este o efemeridă personală într-un singur fișier, în limba română: calculează pozițiile planetare în browser, compară cerul de azi cu o hartă natală și afișează interpretări zilnice, aspecte, reveniri solare, sinastrie, un orrery natal 3D, muzică pe tonurile planetelor și un portret WebM descărcabil. Profilurile se păstrează în localStorage, cu export/import JSON. Nu s-au găsit cereri de rețea în cod. Licență: Apache-2.0 (vezi fișierul LICENSE) (contact: alexio@trom.tf).
 
 ## Audit
 
