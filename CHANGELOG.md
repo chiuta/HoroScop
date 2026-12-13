@@ -1,5 +1,9 @@
 # Jurnal de modificări — HoroScop
 
+## Nepublicat
+
+- Robustețe: importul de profiluri refuză fișiere > 2 MB, limitează la 500 de profiluri per import și tratează eroarea de citire; mesaj nou `importBig` în toate cele 8 limbi. Test nou: `tests/import-limits.test.mjs`.
+
 ## 2.1.4 — 2026-11-30
 
 fff-kit 1.8.2 + fff-texturi 1.2.0: bara de distribuire strânsă implicit pe orice ecran; «Buy Me a Coffee» apare după câteva minute de utilizare activă, fără să acopere alte elemente; contrast garantat (WCAG) pentru textul de pe texturile fractale.
