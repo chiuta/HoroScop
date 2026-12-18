@@ -21,8 +21,8 @@
     "horoscopFF_sidereal_v1",
     "horoscopFF_theme_v1"
   ],
-  "sizeBytes": 1500702,
-  "sha256": "a74caa08308ad410d5a4618a3abacca6ec628533edbff9a64d3879d505056450",
+  "sizeBytes": 1502303,
+  "sha256": "adb5b925b107ddb49b1980f174c39af3dcd2cec5b78a3c5ef246aab2ccefc4a9",
   "csp": {
     "present": true,
     "directives": {
