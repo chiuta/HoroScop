@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "horoscop",
   "name": "Horoscop · fără frontiere",
-  "version": "2.1.4",
-  "updated": "2026-11-30",
+  "version": "2.2.0",
+  "updated": "2026-12-26",
   "description": "O efemeridă personală, calculată local: cerul de azi, comparat cu cerul din clipa nașterii tale. Fără cont, fără server.",
   "egress": [],
   "permissions": [
@@ -21,8 +21,8 @@
     "horoscopFF_sidereal_v1",
     "horoscopFF_theme_v1"
   ],
-  "sizeBytes": 1511071,
-  "sha256": "d103e6774778c0dfa60c71ff61eec6d034b7fa72ff7e1ea21c433e13a4c51173",
+  "sizeBytes": 1511750,
+  "sha256": "266dac0d1e4c8b340e1550556d2eccd97c779db5341437aac6154a269c840dd1",
   "csp": {
     "present": true,
     "directives": {
