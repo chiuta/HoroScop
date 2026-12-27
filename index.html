@@ -8026,7 +8026,7 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
 <meta name="color-scheme" content="dark light">
 <meta name="application-version" content="2.2.1">
 <meta name="last-updated" content="2026-12-27">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Xfi2lWpNsue3ofcSa6nKIqNj6Ud5N0Nl6+HJdsYSgNY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-VHXM5N6w5AgHrApJgH1STPlECjumk0KJ9ZZuCfslokM=' 'sha256-jmtQ4uHIikl3Vwp46Xcn35q3cX1dFJF6opXin3wn7lA=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-MBvUSDhInBL0zPfgKX/0Fp/jb180tjEUA4k2hcCOeE4=' 'sha256-zIPpW62ulGIOs6fIhecHcpFEUq+dyrzA63QLVSafcXE=' 'sha256-RPlKVWq8u5aedMqM9l6yrv35CreBdmdviAs3aDKfDow=' 'sha256-ePKhxygnzbhREe6HzXPU0NGE9gkNWrDNXIib0iE7AJE=' 'sha256-oYISwcu9ke0o6TuUMNjPJxQw8w6LC6/kQwqsZ5NKdh0='; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'; manifest-src 'self'; worker-src 'self'; img-src 'self' data:; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Xfi2lWpNsue3ofcSa6nKIqNj6Ud5N0Nl6+HJdsYSgNY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-VHXM5N6w5AgHrApJgH1STPlECjumk0KJ9ZZuCfslokM=' 'sha256-jmtQ4uHIikl3Vwp46Xcn35q3cX1dFJF6opXin3wn7lA=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-MBvUSDhInBL0zPfgKX/0Fp/jb180tjEUA4k2hcCOeE4=' 'sha256-48uxvN6zIC5UKvH1VhFgi3dhkjfsJC6Ookw/dCNWqcY=' 'sha256-RPlKVWq8u5aedMqM9l6yrv35CreBdmdviAs3aDKfDow=' 'sha256-ePKhxygnzbhREe6HzXPU0NGE9gkNWrDNXIib0iE7AJE=' 'sha256-oYISwcu9ke0o6TuUMNjPJxQw8w6LC6/kQwqsZ5NKdh0='; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'; manifest-src 'self'; worker-src 'self'; img-src 'self' data:; upgrade-insecure-requests">
 <meta name="copyright" content="Licență Apache-2.0, © 2026 Alexandru-Ionuț Chiuță (Alexio). Contact: alexio@trom.tf">
 <meta name="description" content="O efemeridă personală, calculată local: cerul de azi, comparat cu cerul din clipa nașterii tale. Fără cont, fără server.">
 <link rel="canonical" href="https://horoscop.chiuta.ro/">
@@ -10627,16 +10627,18 @@ function detectYodsAndKites(natal, patterns){
   }
   var trigons = patterns.filter(function(p){ return p.type==='trigon_mare'; });
   var kites = [];
+  var lonMap = {}; list.forEach(function(x){ lonMap[x.key] = x.lon; });
+  if (natal.nod) lonMap.nod = natal.nod.lon; /* marele trigon poate include Nodul Nord */
   trigons.forEach(function(tri){
     list.forEach(function(pt){
       if (tri.points.indexOf(pt.key) !== -1) return;
       tri.points.forEach(function(vertexKey){
-        var vertexLon = list.filter(function(x){return x.key===vertexKey;})[0].lon;
+        var vertexLon = lonMap[vertexKey];
         var others = tri.points.filter(function(v){ return v!==vertexKey; });
         var oppAsp = computeAspect(pt.lon, vertexLon);
         if (oppAsp && oppAsp.name==='opoziție'){
-          var lon1 = list.filter(function(x){return x.key===others[0];})[0].lon;
-          var lon2 = list.filter(function(x){return x.key===others[1];})[0].lon;
+          var lon1 = lonMap[others[0]];
+          var lon2 = lonMap[others[1]];
           var s1 = computeAspect(pt.lon, lon1), s2 = computeAspect(pt.lon, lon2);
           if (s1 && s1.name==='sextil' && s2 && s2.name==='sextil'){
             kites.push({trigon:tri.points, opposedVertex:vertexKey, kitePoint:pt.key});
@@ -11799,13 +11801,15 @@ function openForm(id){
     document.getElementById('fOffset').value = (p.utcOffset!=null ? p.utcOffset : 2);
     var cityNameVal = p.cityName || '';
     document.getElementById('fCityName').value = cityNameVal;
+    document.getElementById('cityHint').textContent = '';
     updateCityFieldUI();
     /* compatibilitate cu profiluri salvate înainte de introducerea bazei extinse de localități:
        dacă nu avem un nume de loc, dar avem coordonate deja salvate, le arătăm manual, neatinse. */
+    /* mereu din profilul editat: altfel rămân coordonatele formularului anterior */
+    document.getElementById('fLat').value = p.lat != null ? p.lat : '';
+    document.getElementById('fLon').value = p.lon != null ? p.lon : '';
     if (!cityNameVal && p.lat!=null && p.lon!=null){
       document.getElementById('fCustomLoc').hidden = false;
-      document.getElementById('fLat').value = p.lat;
-      document.getElementById('fLon').value = p.lon;
       document.getElementById('cityHint').textContent = t('citySaved');
     }
   } else {
